@@ -5,8 +5,8 @@
 * **Grupo:** Grupo 1
 * **Proyecto asignado:** Transmisión y recepción de AM en banda base con ADALM-Pluto y Python
 * **Integrantes:**
-  * William Saúl Torres Wilcapi
   * Luis Fernando Daquilema Yambay
+  *  William Saúl Torres Wilcapi
   * Juan José Vargas Núñez
 
 ## Objetivo del proyecto

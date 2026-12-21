@@ -63,7 +63,7 @@ try:
     fig, axs = plt.subplots(2, 1, figsize=(10, 7), constrained_layout=True)
 
     axs[0].plot(freqs_mhz, espectro_db, color="#2ca02c", linewidth=0.9)
-    axs[0].set_title(f"Espectro RX en lazo cerrado (fc = {FC_RF/1e6:.0f} MHz | atenuador 30 dB)")
+    axs[0].set_title(f"Espectro RX con antenas (fc = {FC_RF/1e6:.0f} MHz)")
     axs[0].set_xlabel("Frecuencia (MHz)")
     axs[0].set_ylabel("Magnitud relativa (dB)")
     axs[0].set_xlim((FC_RF - 200e3) / 1e6, (FC_RF + 200e3) / 1e6)
@@ -77,7 +77,7 @@ try:
     axs[1].grid(True, alpha=0.3)
     axs[1].legend(loc="upper right")
 
-    ruta_salida = os.path.join("..", "results", "enlace_am_433mhz_rx.png")
+    ruta_salida = os.path.join("..", "results", "enlace_am_433mhz_antena_rx.png")
     plt.savefig(ruta_salida, dpi=150)
     plt.show()
 

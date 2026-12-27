@@ -73,8 +73,8 @@ def main():
         axs[2].grid(True, alpha=0.3)
         axs[2].legend(loc='upper right')
         plt.savefig(out_path, dpi=150)
-        plt.close(fig)
         print('Guardado:', out_path)
+        plt.show()
     finally:
         sdr.tx_destroy_buffer()
         sdr.rx_destroy_buffer()

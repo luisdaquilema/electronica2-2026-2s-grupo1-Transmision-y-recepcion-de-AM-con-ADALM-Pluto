@@ -53,8 +53,8 @@ def main():
     axes[2].legend(loc='upper right')
     axes[2].grid(True, alpha=0.3)
     plt.savefig(out_path, dpi=150)
-    plt.close(fig)
     print('Guardado:', out_path)
+    plt.show()
 
 if __name__ == '__main__':
     main()

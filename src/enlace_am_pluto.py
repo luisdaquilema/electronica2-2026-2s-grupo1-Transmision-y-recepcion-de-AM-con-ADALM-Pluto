@@ -22,9 +22,9 @@ def main():
         sdr.tx_lo = int(FC_RF)
         sdr.rx_lo = int(FC_RF)
         sdr.rx_buffer_size = int(N_MUESTRAS)
-        sdr.tx_hardwaregain_chan0 = -15.0
+        sdr.tx_hardwaregain_chan0 = -20.0
         sdr.gain_control_mode_chan0 = 'manual'
-        sdr.rx_hardwaregain_chan0 = 10.0
+        sdr.rx_hardwaregain_chan0 = 5.0
         t = np.arange(N_MUESTRAS, dtype=np.float64) / FS
         mensaje = np.cos(2.0 * np.pi * FM * t)
         envolvente = 1.0 + M_MOD * mensaje
